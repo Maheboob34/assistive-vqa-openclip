@@ -1,0 +1,9 @@
+torch
+torchvision
+open_clip_torch
+numpy
+matplotlib
+scikit-learn
+pandas
+Pillow
+tqdm
